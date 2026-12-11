@@ -65,3 +65,4 @@ for category in "${!cat_tx[@]}"; do
     fi
     echo "-$category: ${cat_tx["$category"]} transactions (\$${cat_approved["$category"]:-0} approved, $issues issues) [$flag]"
 done | sort
+
