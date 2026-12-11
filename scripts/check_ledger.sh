@@ -123,7 +123,8 @@ check_functional_test() {
         echo "$output" >&2
         failures=$((failures + 1))
     fi
-}echo "=== Phase 1: Structure ==="
+}
+echo "=== Phase 1: Structure ==="
 check_structure
 echo "=== Phase 2: Script Hygiene and Syntax ==="
 check_scripts
